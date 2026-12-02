@@ -10,7 +10,7 @@ the public. Everything is non-commercial, Apache 2.0 licensed and built in publi
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [QSafe](https://github.com/techroka/qsafe) | Post-quantum readiness for the systems you run. Inventories the cryptography on your hosts and flags what a quantum computer could break. | In development |
+| [QSafe](https://github.com/techroka/qsafe) | Post-quantum readiness for the systems you run. Inventories the cryptography on your hosts and flags what a quantum computer could break. | In&nbsp;development |
 | [Teras](https://github.com/techroka/teras) | Open, public-first baseline skills for AI agents: safety, workflow, review and operations. | Early |
 | [website](https://github.com/techroka/website) | Source for [techroka.com](https://techroka.com). | Live |
 
