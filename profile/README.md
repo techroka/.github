@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="https://techroka.com/og.png" alt="Techroka: a Malaysian lab for exploring technology in the open" width="640">
-</p>
-
-## Techroka
+<img src="banner.png" alt="Techroka: a Malaysian lab for exploring technology in the open" width="100%">
 
 **A Malaysian lab for exploring technology in the open.** The name comes from
 *teroka teknologi*, Malay for exploring technology.
